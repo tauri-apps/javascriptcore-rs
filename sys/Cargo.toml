@@ -19,6 +19,9 @@ version = "2.28"
 [package.metadata.system-deps.javascriptcoregtk_4_1.v2_38]
 version = "2.38"
 
+[package.metadata.system-deps.javascriptcoregtk_4_1.v2_48]
+version = "2.48"
+
 [package.metadata.docs.rs]
 rustdoc-args = ["--generate-link-to-definition"]
 all-features = true
@@ -41,3 +44,4 @@ tempfile = "3"
 [features]
 v2_28 = []
 v2_38 = ["v2_28"]
+v2_48 = ["v2_38"]
