@@ -1,5 +1,9 @@
 # Changelog
 
+## [2.1.0]
+
+- [`073cf86`](https://github.com/tauri-apps/javascriptcore-rs/commit/073cf867b31f910c0991de4182d5268c49f6ad75) ([#94](https://github.com/tauri-apps/javascriptcore-rs/pull/94)) Update JavaScriptCore bindings to v2.48.
+
 ## [2.0.0]
 
 - [`1e15afb`](https://github.com/tauri-apps/javascriptcore-rs/commit/1e15afba6ed9ad56d3b499e58c36a5e222d84c5e) ([#91](https://github.com/tauri-apps/javascriptcore-rs/pull/91)) Bumped `gir` to `ee0e85140a6f` and regenerated bindings.
